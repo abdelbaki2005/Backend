@@ -1,0 +1,20 @@
+import mongoose from 'mongoose';
+
+const Product = mongoose.model('Product', {
+   
+    title: {
+        type: String
+    },
+    description: {
+        type: String
+    },
+    price: {
+        type: Number
+    },
+    image: {
+        type: String
+    }
+
+});
+
+export default Product;
